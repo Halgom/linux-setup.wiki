@@ -35,7 +35,7 @@ PS1='${debian_chroot:+($debian_chroot)}┌──(\A)-(\u@\h)-[\w] $(__git_ps1 "(
   echo "alias grep='grep --color=auto'" >> ~/.bash_aliases
   ```
 
-## Create SSH key pair
+## Configure SSH
 ```
 ssh-keygen
 ```
