@@ -1,6 +1,4 @@
-# Basics of new Linux install
-
-## Update
+## Update System
 ### Debian / Ubuntu (apt based)
 ```
 sudo apt update && sudo apt upgrade -y
