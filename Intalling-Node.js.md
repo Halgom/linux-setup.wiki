@@ -10,5 +10,9 @@
   ```
   nvm install --lts
   ```
+- Test by running :
+  ```
+  node -v
+  ```
 
 done!
