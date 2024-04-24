@@ -1,12 +1,14 @@
-- Run :
+- Intall the Node Version Manager (NVM) :
   ```
   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
   ```
-- Restart your terminal or run  :
+- Apply the changes by restarting your terminal or running :
   ```
   source ~/.bashrc
   ```
-- Run :
+- Install Node.js using NVM :
   ```
   nvm install --lts
   ```
+
+done!
