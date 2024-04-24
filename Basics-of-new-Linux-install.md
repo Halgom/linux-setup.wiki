@@ -45,3 +45,4 @@ Register your public key on the remote services you use (github...)
 ## Other stuff
 
 - [Install Docker Engine](https://github.com/Halgom/linux-setup/wiki/Install-Docker-Engine)
+- [Installing Node.js](https://github.com/Halgom/linux-setup/wiki/Intalling-Node.js)
