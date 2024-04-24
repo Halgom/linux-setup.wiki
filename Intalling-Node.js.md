@@ -1,4 +1,4 @@
-- Follow the instruction at [Installing NVM (Node Version Manager)](https://github.com/nvm-sh/nvm?tab=readme-ov-file#install--update-script)
+- Follow the instruction at <a href="https://github.com/nvm-sh/nvm?tab=readme-ov-file#install--update-script" target="_blank">Installing NVM (Node Version Manager)</a>
 - Run :
   ```
   nvm install --lts
